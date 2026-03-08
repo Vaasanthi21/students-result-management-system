@@ -3,9 +3,9 @@ require_once 'includes/auth.php';
 
 if (isLoggedIn()) {
     if ($_SESSION['user_role'] === 'student') {
-        header('Location: student/dashboard.php');
+        header('Location: ' . BASE_PATH . 'student/dashboard.php');
     } else {
-        header('Location: faculty/dashboard.php');
+        header('Location: ' . BASE_PATH . 'faculty/dashboard.php');
     }
     exit;
 }
@@ -18,9 +18,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (login($userid, $password)) {
         $token = urlencode($userid);
         if ($_SESSION['user_role'] === 'student') {
-            header('Location: student/dashboard.php?token=' . $token);
+            header('Location: ' . BASE_PATH . 'student/dashboard.php?token=' . $token);
         } else {
-            header('Location: faculty/dashboard.php?token=' . $token);
+            header('Location: ' . BASE_PATH . 'faculty/dashboard.php?token=' . $token);
         }
         exit;
     } else {

@@ -128,7 +128,7 @@ $token = isset($_GET['token']) ? $_GET['token'] : $_SESSION['user_id'];
 <body>
     <div class="header">
         <h1><?php echo APP_NAME; ?> - Student Results</h1>
-        <a href="dashboard.php?token=<?php echo $token; ?>">Back to Dashboard</a>
+        <a href="<?php echo BASE_PATH; ?>faculty/dashboard.php?token=<?php echo $token; ?>">Back to Dashboard</a>
     </div>
     
     <div class="container">
@@ -186,7 +186,7 @@ $token = isset($_GET['token']) ? $_GET['token'] : $_SESSION['user_id'];
         <div class="student-info">
             <h2>Student Not Found</h2>
             <p>The requested student could not be found.</p>
-            <a href="dashboard.php?token=<?php echo $token; ?>">Back to Dashboard</a>
+            <a href="<?php echo BASE_PATH; ?>faculty/dashboard.php?token=<?php echo $token; ?>">Back to Dashboard</a>
         </div>
         <?php endif; ?>
     </div>

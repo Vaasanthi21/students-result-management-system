@@ -71,7 +71,7 @@ function logout() {
 
 function requireLogin() {
     if (!isLoggedIn()) {
-        header('Location: index.php');
+        header('Location: ' . BASE_PATH . 'index.php');
         exit;
     }
 }
@@ -79,7 +79,7 @@ function requireLogin() {
 function requireRole($role) {
     requireLogin();
     if ($_SESSION['user_role'] !== $role) {
-        header('Location: index.php');
+        header('Location: ' . BASE_PATH . 'index.php');
         exit;
     }
 }

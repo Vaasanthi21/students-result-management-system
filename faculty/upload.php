@@ -111,7 +111,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['csv'])) {
 <body>
     <div class="header">
         <h1><?php echo APP_NAME; ?> - Upload Results</h1>
-        <a href="dashboard.php">Back to Dashboard</a>
+        <a href="<?php echo BASE_PATH; ?>faculty/dashboard.php">Back to Dashboard</a>
     </div>
     
     <div class="container">

@@ -9,4 +9,5 @@ session_start();
 
 define('APP_NAME', 'Students Result Management System');
 define('APP_URL', 'http://localhost:8080');
+define('BASE_PATH', '/academic-result-system/');
 ?>

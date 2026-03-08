@@ -122,7 +122,7 @@ $token = isset($_GET['token']) ? $_GET['token'] : $_SESSION['user_id'];
         <h1><?php echo APP_NAME; ?> - Faculty Portal</h1>
         <div class="user-info">
             <span>Welcome, <?php echo $_SESSION['user_name']; ?></span>
-            <a href="../logout.php">Logout</a>
+            <a href="<?php echo BASE_PATH; ?>logout.php">Logout</a>
             <span style="font-size:12px;opacity:0.7;">(Token: <?php echo substr($token, 0, 6); ?>...)</span>
         </div>
     </div>
@@ -136,7 +136,7 @@ $token = isset($_GET['token']) ? $_GET['token'] : $_SESSION['user_id'];
             <div class="stat-card">
                 <h3>Upload Results</h3>
                 <div class="value" style="font-size: 16px; margin-top: 10px;">
-                    <a href="upload.php?token=<?php echo $token; ?>" class="btn">Upload CSV</a>
+                    <a href="<?php echo BASE_PATH; ?>faculty/upload.php?token=<?php echo $token; ?>" class="btn">Upload CSV</a>
                 </div>
             </div>
         </div>
@@ -164,7 +164,7 @@ $token = isset($_GET['token']) ? $_GET['token'] : $_SESSION['user_id'];
                             <td><?php echo $s['email']; ?></td>
                             <td><?php echo $s['semester']; ?></td>
                             <td class="actions">
-                                <a href="view-results.php?id=<?php echo $s['userid']; ?>&token=<?php echo $token; ?>">View Results</a>
+                                <a href="<?php echo BASE_PATH; ?>faculty/view-results.php?id=<?php echo $s['userid']; ?>&token=<?php echo $token; ?>">View Results</a>
                             </td>
                         </tr>
                         <?php endforeach; ?>
